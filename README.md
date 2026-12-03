@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Eyerusalem Taeme Profile Banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/jetina1/jetina1/main/assets/banner.svg" alt="Eyerusalem Taeme Profile Banner" width="100%" />
 </p>
 
 <p align="center">
