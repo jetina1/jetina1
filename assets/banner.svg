@@ -21,61 +21,61 @@
     <rect x="10" y="10" width="1080" height="400" fill="url(#bgGrad)" />
     <rect x="10" y="10" width="1080" height="400" fill="url(#dots)" />
 
-    <!-- Status Pill -->
-    <rect x="56" y="48" width="245" height="34" rx="17" fill="#dcfce7" stroke="#86efac" />
-    <circle cx="76" cy="65" r="5" fill="#10b981" />
-    <text x="90" y="70" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#14532d">
+    
+    <rect x="52" y="46" width="240" height="34" rx="17" fill="#dcfce7" stroke="#86efac" />
+    <circle cx="72" cy="63" r="5" fill="#10b981" />
+    <text x="86" y="68" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#14532d">
       Available for opportunities
     </text>
 
-    <!-- Name & Headline -->
-    <text x="56" y="142" font-family="system-ui, -apple-system, sans-serif" font-size="52" font-weight="800" fill="url(#nameGrad)">
+    
+    <text x="52" y="140" font-family="system-ui, -apple-system, sans-serif" font-size="50" font-weight="800" fill="url(#nameGrad)">
       Eyerusalem Taeme
     </text>
-    <text x="56" y="188" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="600" fill="#1e293b">
+    <text x="52" y="184" font-family="system-ui, -apple-system, sans-serif" font-size="17.5" font-weight="600" fill="#1e293b">
       Software Engineer · Mobile App Developer · AI in Progress
     </text>
-    <text x="56" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#334155">
-      &gt; I build <tspan font-weight="700" fill="#0f8a5f">scalable mobile &amp; AI apps_</tspan>
+    <text x="52" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18.5" fill="#334155">
+      &gt; I build <tspan font-weight="700" fill="#0f8a5f">mobile &amp; AI apps_</tspan>
     </text>
 
-    <!-- Stat Pills -->
-    <g font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#1e293b">
-      <rect x="56" y="274" width="132" height="34" rx="8" fill="#ffffff" fill-opacity="0.85" stroke="#cbd5e1" />
-      <text x="72" y="296">2+ Published apps</text>
+    
+    <g font-family="system-ui, -apple-system, sans-serif" font-size="13.5" fill="#1e293b">
+      <rect x="52" y="272" width="144" height="34" rx="8" fill="#ffffff" fill-opacity="0.88" stroke="#cbd5e1" />
+      <text x="66" y="294">2+ Published apps</text>
 
-      <rect x="200" y="274" width="132" height="34" rx="8" fill="#ffffff" fill-opacity="0.85" stroke="#cbd5e1" />
-      <text x="216" y="296">2+ Yrs experience</text>
+      <rect x="206" y="272" width="136" height="34" rx="8" fill="#ffffff" fill-opacity="0.88" stroke="#cbd5e1" />
+      <text x="220" y="294">2+ Yrs experience</text>
 
-      <rect x="344" y="274" width="175" height="34" rx="8" fill="#ffffff" fill-opacity="0.85" stroke="#cbd5e1" />
-      <text x="360" y="296">Addis Ababa, Ethiopia</text>
+      <rect x="352" y="272" width="166" height="34" rx="8" fill="#ffffff" fill-opacity="0.88" stroke="#cbd5e1" />
+      <text x="366" y="294">Addis Ababa, Ethiopia</text>
     </g>
 
-    <!-- Right Code Window -->
-    <rect x="575" y="44" width="465" height="332" rx="14" fill="#ffffff" fill-opacity="0.94" stroke="#cbd5e1" />
-    <line x1="575" y1="82" x2="1040" y2="82" stroke="#e2e8f0" />
-    <circle cx="600" cy="63" r="6" fill="#ff5f56" />
-    <circle cx="620" cy="63" r="6" fill="#ffbd2e" />
-    <circle cx="640" cy="63" r="6" fill="#27c93f" />
-    <text x="807" y="68" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#64748b">
-      ~/projects/career.tsx
+    
+    <rect x="572" y="44" width="472" height="332" rx="14" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" />
+    <line x1="572" y1="82" x2="1044" y2="82" stroke="#e2e8f0" />
+    <circle cx="597" cy="63" r="6" fill="#ff5f56" />
+    <circle cx="617" cy="63" r="6" fill="#ffbd2e" />
+    <circle cx="637" cy="63" r="6" fill="#27c93f" />
+    <text x="808" y="68" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#64748b">
+      ~/projects/bekur-guide.tsx
     </text>
 
     <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">
-      <text x="600" y="116" fill="#94a3b8">1</text>
-      <text x="628" y="116" fill="#64748b">// Mobile &amp; intelligent systems</text>
+      <text x="597" y="116" fill="#94a3b8">1</text>
+      <text x="625" y="116" fill="#64748b">// Mobile &amp; intelligent systems</text>
 
-      <text x="600" y="144" fill="#94a3b8">2</text>
-      <text x="628" y="144" fill="#7c3aed">export function <tspan fill="#0f172a">Build</tspan>() {</text>
+      <text x="597" y="144" fill="#94a3b8">2</text>
+      <text x="625" y="144" fill="#7c3aed">export function <tspan fill="#0f172a">ExploreApp</tspan>() {</text>
 
-      <text x="600" y="172" fill="#94a3b8">3</text>
-      <text x="646" y="172" fill="#0f172a">return &lt;<tspan fill="#0284c7">MobileApp</tspan> aiEnabled /&gt;;</text>
+      <text x="597" y="172" fill="#94a3b8">3</text>
+      <text x="643" y="172" fill="#0f172a">return &lt;<tspan fill="#0284c7">MapPanorama</tspan> aiEnabled /&gt;;</text>
 
-      <text x="600" y="200" fill="#94a3b8">4</text>
-      <text x="628" y="200" fill="#7c3aed">}</text>
+      <text x="597" y="200" fill="#94a3b8">4</text>
+      <text x="625" y="200" fill="#7c3aed">}</text>
 
-      <text x="600" y="256" fill="#94a3b8">5</text>
-      <text x="628" y="256" fill="#0f8a5f">// ship it ✓</text>
+      <text x="597" y="256" fill="#94a3b8">5</text>
+      <text x="625" y="256" fill="#0f8a5f">// ship it ✓</text>
     </g>
   </g>
 </svg>
