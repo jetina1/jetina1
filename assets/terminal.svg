@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 350" width="100%" height="auto">
+  <defs>
+    <clipPath id="termClip">
+      <rect x="10" y="10" width="1080" height="330" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#termClip)">
+    <rect x="10" y="10" width="1080" height="330" fill="#ffffff" stroke="#d0d7de" />
+    <rect x="10" y="10" width="1080" height="40" fill="#f6f8fa" />
+    <line x1="10" y1="50" x2="1090" y2="50" stroke="#e5e7eb" />
+
+    <circle cx="34" cy="30" r="6" fill="#ff5f56" />
+    <circle cx="54" cy="30" r="6" fill="#ffbd2e" />
+    <circle cx="74" cy="30" r="6" fill="#27c93f" />
+    <text x="550" y="35" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#57606a">
+      eyerusalem@addis: ~ - zsh
+    </text>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14.5">
+      <text x="28" y="78">
+        <tspan fill="#0f8a5f" font-weight="600">eyerusalem@addis</tspan>
+        <tspan fill="#57606a"> ~ $</tspan>
+        <tspan fill="#24292f"> whoami</tspan>
+      </text>
+      <text x="28" y="100" fill="#0f8a5f">
+        Eyerusalem Taeme — Software Engineer, Mobile App Developer &amp; AI Engineer in Progress
+      </text>
+
+      <text x="28" y="126">
+        <tspan fill="#0f8a5f" font-weight="600">eyerusalem@addis</tspan>
+        <tspan fill="#57606a"> ~ $</tspan>
+        <tspan fill="#24292f"> cat about.yml</tspan>
+      </text>
+      <text x="28" y="148">
+        <tspan fill="#3b6ef6">mobile:</tspan>
+        <tspan fill="#24292f">     React Native, Flutter, TypeScript, Redux Saga, Zustand, React Query</tspan>
+      </text>
+      <text x="28" y="169">
+        <tspan fill="#3b6ef6">backend_db:</tspan>
+        <tspan fill="#24292f"> Node.js, NestJS, Laravel, PostgreSQL, SQLite, MySQL</tspan>
+      </text>
+      <text x="28" y="190">
+        <tspan fill="#3b6ef6">ai_focus:</tspan>
+        <tspan fill="#24292f">   Machine Learning, LLM Applications, AI Agents</tspan>
+      </text>
+      <text x="28" y="211">
+        <tspan fill="#3b6ef6">shipped:</tspan>
+        <tspan fill="#24292f">    Bekur Guide, Ashu Geberew, Ethio Games, Org360, MyLaundry, Gebeta Staff</tspan>
+      </text>
+      <text x="28" y="232">
+        <tspan fill="#3b6ef6">based_in:</tspan>
+        <tspan fill="#24292f">   Addis Ababa, Ethiopia</tspan>
+      </text>
+      <text x="28" y="253">
+        <tspan fill="#3b6ef6">website:</tspan>
+        <tspan fill="#0f8a5f">    eyerusalem-taeme.arcaneplcs.com</tspan>
+      </text>
+
+      <text x="28" y="279">
+        <tspan fill="#0f8a5f" font-weight="600">eyerusalem@addis</tspan>
+        <tspan fill="#57606a"> ~ $</tspan>
+        <tspan fill="#24292f"> eas build --platform all --profile production</tspan>
+      </text>
+      <text x="44" y="299" fill="#57606a">▸ bundling JS &amp; assets ......... done</text>
+      <text x="44" y="316" fill="#57606a">▸ verifying store compliance ... done</text>
+      <text x="28" y="334">
+        <tspan fill="#0f8a5f" font-weight="700">✓ shipped.</tspan>
+        <tspan fill="#0f8a5f"> Let's build something impactful together.</tspan>
+      </text>
+    </g>
+  </g>
+</svg>
